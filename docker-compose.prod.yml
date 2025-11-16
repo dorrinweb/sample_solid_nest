@@ -1,0 +1,26 @@
+version: '3.9'
+
+services:
+  app:
+    container_name: solid-sample-nest-prod
+    build:
+      context: .
+      target: prod
+    env_file: .env.production
+    ports:
+      - "${PORT}:3000"
+    depends_on:
+      - postgres
+
+  postgres:
+    container_name: solid-sample-postgres-prod
+    image: postgres:15
+    restart: always
+    env_file: .env.production   
+    ports:
+      - "5441:5432"
+    volumes:
+      - postgres_data_prod:/var/lib/postgresql/data
+
+volumes:
+  postgres_data_prod:

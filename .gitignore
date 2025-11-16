@@ -1,0 +1,65 @@
+# -----------------------------------
+# Node & NestJS
+# -----------------------------------
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Ignore compiled configuration
+*.js.map
+
+# -----------------------------------
+# Environment Files
+# -----------------------------------
+.env
+.env.*
+!*.env.example
+
+# -----------------------------------
+# Docker
+# -----------------------------------
+# Local dev & prod postgres volumes
+postgres_data_dev/
+postgres_data_prod/
+
+# Docker temp files
+*.pid
+*.seed
+docker-compose.override.yml
+
+# -----------------------------------
+# Logs
+# -----------------------------------
+logs/
+*.log
+log/
+stdout.log
+stderr.log
+
+# -----------------------------------
+# OS / System Files
+# -----------------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# IDE / Editor
+# -----------------------------------
+.vscode/
+.idea/
+*.iml
+
+# JetBrains Rider & WebStorm
+*.ipr
+*.iws
+
+# -----------------------------------
+# Cache
+# -----------------------------------
+.cache/
+coverage/
+.tmp/
+temp/
